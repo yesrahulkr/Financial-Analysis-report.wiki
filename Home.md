@@ -1,0 +1,5 @@
+This financial analysis report will examine the sales and profit of a Festman Store for the previous year and the current year. The report will provide an overview of the company's financial performance, analyze key financial ratios, and identify trends and areas for improvement.
+
+![financial report](https://user-images.githubusercontent.com/96253006/230038872-b338895e-25b5-42bb-9f59-6fcd6005abe7.jpg)
+
+The Store has experienced a significant increase in sales and profit for the current year compared to the previous year. The company's successful marketing strategies, increased brand recognition, cost-cutting measures, and efficient use of assets have contributed to this growth. The increase in financial ratios such as gross profit margin, net profit margin, and ROA also indicate that the company is making sound financial decisions. However, the company should continue to monitor its financial performance and identify areas for improvement to maintain its growth trajectory.
